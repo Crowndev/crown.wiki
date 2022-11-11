@@ -1,0 +1,3 @@
+If you take part in the testnet program then you need a Github account to be able to create and edit issues. It is free and easy to create an account and should take less than 5 minutes to do so. Once you've created the account you can open and update issues in the [Crown repository](https://github.com/Crowndev/crown) without any further enrollment steps.
+
+Click the `Sign up` button at [https://github.com/](https://github.com/) to get started.
