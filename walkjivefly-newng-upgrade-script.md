@@ -3,7 +3,7 @@ This is the script I use for quickly updating a testnet masternode/systemnode. I
 crown-cli stop
 newng <version number> [wipe|wipeall]
 ```
-Replace <version number> by the desired release tag, eg: `0.0.0.69`.
+Replace `<version number>` by the desired release tag, eg: `0.0.0.69`. You can find the newest version number [here](https://github.com/Crowndev/crown/releases/latest).
 
 If you want to wipe and resync the chain 
 * add the `wipe` parm (preserves the wallet)
