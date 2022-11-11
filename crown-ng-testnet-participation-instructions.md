@@ -158,9 +158,9 @@ You should see this result
 `./linux/crown-cli createcontract yourissuingaddress contractname contractsymbol contract_url website_url description  scriptcode`
 
 ### Contracts (Example)
-```
-./linux/crown-cli createcontract "mnYHVYz5vZLDxCeqgbvwVm2EXUcnKQeHmJ" "defunctecs" "deft" "https://crownplatform.com" "https://crownplatform.com/" "Testing Contracts" ""
+`./linux/crown-cli createcontract "mnYHVYz5vZLDxCeqgbvwVm2EXUcnKQeHmJ" "defunctecs" "deft" "https://crownplatform.com" "https://crownplatform.com/" "Testing Contracts" ""`
 Result (Example)
+```
 {
   "txid": "bd91d211230f7cb54d14fd493897193699e9370519140a95ce31430242655040",
   "hex": "1968747470733a2f2f63726f776e706c6174666f726d2e636f6d04646566740a646566756e6374656373226d6e594856597a35765a4c447843657167627677566d32455855636e4b5165486d4a1154657374696e6720436f6e7472616374731a68747470733a2f2f63726f776e706c6174666f726d2e636f6d2f0046304402203b4157ace92d04ebfc2f669730242e380d64611916bfe8fcfd6ce0409f5bbce502202f9dd3da9c918927eb685746bdfd08621d0af9b3ef62c1ddb68c947219867aa7"
@@ -175,12 +175,14 @@ Result (Example)
 `./linux/crown-cli createasset "RainCoin" "RIC" "1000" "100000" "1715352029" "1" "true" "true" "true" "true" "1968747470733a2f2f63726f776e706c6174666f726d2e636f6d04646566740a646566756e6374656373226d6e594856597a35765a4c447843657167627677566d32455855636e4b5165486d4a1154657374696e6720436f6e7472616374731a68747470733a2f2f63726f776e706c6174666f726d2e636f6d2f0046304402203b4157ace92d04ebfc2f669730242e380d64611916bfe8fcfd6ce0409f5bbce502202f9dd3da9c918927eb685746bdfd08621d0af9b3ef62c1ddb68c947219867aa7"`
 
 Result (Example)
+
 `f07e5b8e87913f380fe46fc58b43603f5b3d019d2a4f4f6c83e5c327b6b683bc`
 
 ## Proposal (Prepare)
 
 `./linux/crown-cli mnbudget prepare deftest1 https://crownplatform.com/ 120 350 mnueeaRXq5jxfRoYVYCtP9kEEMSU4kws8B 10`
 Result (Example)
+
 `365deb183c8adfff53816422a9753005399385f09004b919ad06d1f407193c1d`
 
 ## Proposal (Submit)
