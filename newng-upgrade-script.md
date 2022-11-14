@@ -16,14 +16,24 @@ If `crown.conf` already exists when the script runs then it is left unchanged.
 
 ```
 #!/usr/bin/bash
+if [[ -n $(pidof crownd) ]]; then
+  echo "crownd is running. You need to stop it before attempting to upgrade."
+  exit
+fi
+function version { echo "$@" | awk -F. '{ printf("%d%03d%03d%03d\n", $1,$2,$3,$4); }'; }
 cd
 mkdir -p tmp
 cd tmp
-rm linux.tar.xz
-rm -rf linux
-wget https://github.com/Crowndev/crown/releases/download/$1/linux.tar.xz
-tar -xvf linux.tar.xz
-sudo mv linux/* /usr/local/bin
+rm -f linux.tar.xz x86_64-pc-linux-gnu.tar.xz
+rm -rf linux x86_64-pc-linux-gnu.tar.xz
+if [ $(version $1) -le $(version "0.0.0.71") ]; then
+  name="linux"
+else
+  name="x86_64-pc-linux-gnu"
+fi
+wget https://github.com/Crowndev/crown/releases/download/$1/$name.tar.xz
+tar -xvf $name.tar.xz
+sudo cp $name/* /usr/local/bin
 cd
 mkdir -p .crown
 cd .crown
