@@ -1,3 +1,5 @@
+The latest version of this document may be found [here](https://docs.google.com/document/d/1avYEDmUi7qXbZqGL6lJA5TuOe7Quyyy89CrtexCKE2o/edit)
+
 ## Config file (.crown/crown.conf not .crown/testnet3/crown.conf)
 ```
 server=1
