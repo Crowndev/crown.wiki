@@ -1,4 +1,4 @@
-[This](https://raw.githubusercontent.com/Crowndev/crown/main/scripts/monitor) is the script I use for quickly updating a testnet masternode/systemnode. It's not foolproof but it does most of the work required most of the time. I call it `newng` and place it in `$HOME/bin` so it's included in the default $PATH in the recommended VPS setup. Then, whenever there is a new release it is simple to run by
+[This](https://raw.githubusercontent.com/Crowndev/crown/main/scripts/newng) is the script I use for quickly updating a testnet masternode/systemnode. It's not foolproof but it does most of the work required most of the time. I call it `newng` and place it in `$HOME/bin` so it's included in the default $PATH in the recommended VPS setup. Then, whenever there is a new release it is simple to run by
 ```
 crown-cli stop
 newng <version number> [wipe|wipeall]
